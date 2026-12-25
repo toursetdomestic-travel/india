@@ -104,7 +104,7 @@ mobile/www/        placeholder web assets for the shell
 
 ## Deployment (GitHub + Vercel + PostgreSQL)
 
-Production: **https://tourset-dun.vercel.app** (project `tourset`, functions in Mumbai `bom1`).
+Production: **https://tourset-domestic.vercel.app** (project `tourset-domestic`, functions in Mumbai `bom1`).
 
 1. Create a PostgreSQL database (Supabase, Neon or similar) and copy its connection string.
 2. Set environment variables in Vercel: `APP_DATABASE_URL` (pooled), `APP_DATABASE_URL_UNPOOLED` (direct, used for migrations), `AUTH_SECRET`, `NEXT_PUBLIC_SITE_URL`, and `BLOB_READ_WRITE_TOKEN` if using uploads.

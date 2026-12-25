@@ -3,7 +3,7 @@
 ## Website
 
 Deploys are automatic: every push to `main` on GitHub deploys to Vercel at
-`https://tourset-dun.vercel.app`. You can also deploy manually:
+`https://tourset-domestic.vercel.app`. You can also deploy manually:
 
 ```bash
 npx vercel deploy --prod

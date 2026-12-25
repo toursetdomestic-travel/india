@@ -2,7 +2,7 @@
 
 ## Signing in
 
-- Admin/staff: `https://tourset-dun.vercel.app/login` → you land on `/admin`.
+- Admin/staff: `https://tourset-domestic.vercel.app/login` → you land on `/admin`.
 - Customers use the same login page and land on `/account`.
 
 Change the seeded admin password at `/account/profile` after the first login.

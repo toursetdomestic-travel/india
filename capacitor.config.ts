@@ -10,7 +10,7 @@ const config: CapacitorConfig = {
   appName: "TourSet",
   webDir: "mobile/www",
   server: {
-    url: process.env.MOBILE_APP_URL ?? "https://tourset-dun.vercel.app",
+    url: process.env.MOBILE_APP_URL ?? "https://tourset-domestic.vercel.app",
     cleartext: false,
   },
   android: {
