@@ -6,7 +6,7 @@ export const SETTING_DEFAULTS: Record<string, string> = {
   company_name: "TourSet",
   tagline: "Your trusted partner for domestic travel across India",
   phone: "+91 94412 30700",
-  email: "rakesh.leadux@gmail.com",
+  email: "tourset.domestic@gmail.com",
   address: "Dilsukhnagar, Hyderabad, Telangana 500060",
   whatsapp: "",
   instagram: "",
